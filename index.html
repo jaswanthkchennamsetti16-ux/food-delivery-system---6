@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Online Food Delivery System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <h1>Online Food Delivery System</h1>
+    <p>Browse restaurants, check what they serve and see where they are.</p>
+  </header>
+
+  <main>
+    <div class="toolbar">
+      <button id="loadBtn" type="button">Load Restaurants</button>
+      <p id="status" role="status" aria-live="polite">Click the button to load the restaurant list.</p>
+    </div>
+
+    <!-- Restaurant details are added here by script.js -->
+    <section id="restaurantSection" class="grid" aria-label="Restaurant details"></section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
